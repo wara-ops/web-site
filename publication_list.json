@@ -1,0 +1,64 @@
+[
+    {
+        "title": "Code for Machines, Not Just Humans: Quantifying AI-Friendliness with Code Health Metrics",
+        "author": "Markus Borg, Nadim Hagatulah, Adam Tornhill, Emma S\u00f6derberg",
+        "where": "3rd ACM International Conference on AI Foundation Models and Software Engineering (FORGE 2026)",
+        "year": 2026,
+        "month": "January",
+        "download": "https://arxiv.org/abs/2601.02200",
+        "affiliation": "Lund University"
+    },
+    {
+        "title": "Code Health in LLM-Based Test Generation: Effectiveness and Token Efficiency",
+        "author": "Freya Wirdemann, Markus Borg, Nadim Hagatulah, Adam Tornhill",
+        "where": "Engineering Track of the 26th IEEE International Conference on Source Code Analysis and Manipulation (SCAM 2026)",
+        "year": 2026,
+        "month": "August",
+        "download": "https://arxiv.org/abs/2608.18645v1",
+        "affiliation": "Lund University"
+    },
+    {
+        "title": "Are We Lost in the Woods? Detecting Silent Semantic Faults for Random Forest Classifiers with Data-informed Static Analysis.",
+        "author": "Meijer, W., Ohl, L., Sandahl, K., & Varro, D.",
+        "where": "(Preprint)",
+        "year": 2026,
+        "month": "June",
+        "download": "https://arxiv.org/abs/2606.07709",
+        "affiliation": "Lund University"
+    },
+    {
+        "title": "Trust-calibrated code review: a participatory design study of review workflows for LLM-generated multi-file changes",
+        "author": "Gullstrand Heander, L., Sergeyuk, A., Zakharov, I., S\u00f6derberg, E. & Mukhortov, N.",
+        "year": 2026,
+        "month": "October",
+        "where": "20th International Symposium on Empirical Software Engineering and Measurement (ESEM 2026)",
+        "download": "https://portal.research.lu.se/en/persons/lo-gullstrand-heander/publications/",
+        "affiliation": "Lund University"
+    },
+    {
+        "title": "Orchestrating AI-assisted code remediation: socio-technical bottlenecks in a large industrial repository",
+        "author": "Bexell, A., Gullstrand Heander, L., S\u00f6derberg, E. & Eldh, S.",
+        "year": 2026,
+        "month": "September",
+        "download": "https://portal.research.lu.se/en/persons/lo-gullstrand-heander/publications/",
+        "where": "(Preprint)",
+        "affiliation": "Lund University"
+    },
+    {
+        "title": "Helpful but fallible: developer experiences of AI tools under a coordinated industrial rollout",
+        "author": "Bexell, A., Gupta, R., Gullstrand Heander, L., S\u00f6derberg, E., Runeson, P., Eldh, S., Shi, W. & Malysh, K.",
+        "year": 2026,
+        "month": "September",
+        "download": "https://portal.research.lu.se/en/persons/lo-gullstrand-heander/publications/",
+        "where": "(Preprint)",
+        "affiliation": "Lund University"
+    },
+    {
+        "title": "Code review as decision-making: building a cognitive model from the questions asked during code review",
+        "author": "Gullstrand Heander, L., S\u00f6derberg, E. & Rydenf\u00e4lt, C.",
+        "year": 2026,
+        "download": "https://portal.research.lu.se/en/persons/lo-gullstrand-heander/publications/",
+        "where": "Empirical Software Engineering. 31, 39 p., 54.",
+        "affiliation": "Lund University"
+    }
+]
